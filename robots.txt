@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zhouxiagg3.github.io/wangyebanxin/sitemap.xml
